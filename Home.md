@@ -1,4 +1,6 @@
-## **Configuration file**
+
+
+* [Configuration File](https://github.com/grahamjevon/ReG/wiki/Configuration-File)
 
 You can configure some values to make the program work for your particular needs. The following settings can be changed
 
@@ -75,11 +77,3 @@ If the configuration file is not present or the setting is blank, the program de
 This requires a "Yes" or "No" answer.
 
 Selecting "Yes" will impact the export file path. It will use the prefix to find a folder that within the specified filepath that contains that prefix before it exports the file.
-
-
-# Single Child Records
-
-If your dataset contains any single child records (e.g. A "Series" that contains only one "File"), the program will warn you. It will:
-* Tell you how many single child records have been found per level
-* Tell you the row numbers where these can be found in the original dataset (to help you manually validate the records)
-* Export a subset of data containing containing just the single child records and their parents (to help you manually validate the records).
