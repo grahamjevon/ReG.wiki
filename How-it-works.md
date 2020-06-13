@@ -1,6 +1,6 @@
 # **In a nutshell**
 
-When you run the program, it will import your Excel or csv file, generate references, and finally export your transformed dataset as a new Excel or csv file. The original file will remain unchanged.
+When you run the program, it will import your selected Excel or csv file, generate references, and finally export your transformed dataset as a new Excel or csv file. The original file will remain unchanged.
 
 The program also provides some data validation. Most notably, it checks the data for single child records.
 
@@ -10,7 +10,13 @@ When you run the program, the following sequence will occur:
 
 ## 1. Enter a prefix [Mandatory]
 
+The prefix you enter will be applied to the beginning of every reference number that is generated. 
+
 ## 2. Enter the name of the file you want to upload [Mandatory]
+
+You need to enter the full filename including the file extension
+
+_Example:_ DatasetFilename.xlsx
 
 ## 3. Select worksheet [Conditional]
 
