@@ -1,4 +1,4 @@
-## # **Configuration file**
+## **Configuration file**
 
 You can configure some values to make the program work for your particular needs. The following settings can be changed
 
