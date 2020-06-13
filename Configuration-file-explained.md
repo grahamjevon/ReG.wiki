@@ -26,9 +26,15 @@ This requires a "Yes" or "No" answer.
 
 Selecting "Yes" will impact the import file path. It will use the prefix to find a folder within the specified file path that contains that prefix before it looks for the file to import.
 
+![Windows folders](https://github.com/grahamjevon/GJ_Images/blob/master/ReG%20Desktop%20Folders.PNG)
+
+If the entered prefix is EAP0001, it will look inside the folder that begins EAP0001 for the file to upload.
+
 ## ExcelWorksheet
 
 If you import an Excel file that contains multiple worksheets, you must inform the program which worksheet you want to import.
+
+![Screenshot of Microsoft Excel worksheets](https://github.com/grahamjevon/GJ_Images/blob/master/ReG%20Worksheets.PNG)
 
 This configuration setting gives you the opportunity to specify the name of the particular worksheet you want to import. This is useful if you will regularly use the program on the same worksheet name. When you run the program it will automatically import the specified worksheet. If specified worksheet name is not present, you will be asked to select the name of the worksheet you wish to import.
 
