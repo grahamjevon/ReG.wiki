@@ -1,6 +1,6 @@
 ReG is a python program that generates reference numbers for hierarchical data. It is specifically designed for structured archival metadata, but could be used to generate references for other purposes. 
 
 * How it works
-* [Configuration file explained](https://github.com/grahamjevon/ReG/wiki/Configuration-File)
+* [Configuration file explained](https://github.com/grahamjevon/ReG/wiki/Configuration-file-explained)
 * [Validating single child records](https://github.com/grahamjevon/ReG/wiki/Validating-Single-Child-Records)
 
