@@ -4,8 +4,13 @@ You can configure some values to make the program work for your particular needs
 
 **Hierarchy**
 
+You must list the levels within your institutions hierarchy inside square brackets. Each level should be entered inside inverted commas and each level should be separated by a comma. You should list the hierarchy levels in order. The highest level at the start and the lowest level at the end. For example:
 
-If the configuration file is not present or the setting is blank, the program default to the following hierarchy:
+["Collection", "Series", "File", "Item"]
+
+When you run the program, if the hierarchy column contains any data not found in the configured hierarchy list, you will be warned and given three options to proceed.
+
+If the configuration file is not present or the setting is blank, the program will default to the following hierarchy:
 ["Fonds","Sub-fonds","Sub-sub-fonds","Sub-sub-sub-fonds","Series","Sub-series","Sub-sub-series","Sub-sub-sub-series","File","Item","Sub-item","Sub-sub-item","Sub-sub-sub-item"]
 
 **Encoding**
@@ -70,3 +75,11 @@ If the configuration file is not present or the setting is blank, the program de
 This requires a "Yes" or "No" answer.
 
 Selecting "Yes" will impact the export file path. It will use the prefix to find a folder that within the specified filepath that contains that prefix before it exports the file.
+
+
+# Single Child Records
+
+If your dataset contains any single child records (e.g. A "Series" that contains only one "File"), the program will warn you. It will:
+* Tell you how many single child records have been found per level
+* Tell you the row numbers where these can be found in the original dataset (to help you manually validate the records)
+* Export a subset of data containing containing just the single child records and their parents (to help you manually validate the records).
