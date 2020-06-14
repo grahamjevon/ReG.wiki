@@ -11,7 +11,7 @@ You can download and install this like any other application.
 
 ### 2. Download the .py file on this site
 
-This is the actual ReG program that you will run to generate the references. You can save this anywhere on your computer. For further guidance on where to store this file see here: https://github.com/grahamjevon/ReG/wiki/Configuration-file-explained#importfilepath
+This is the actual ReG program that you will run to generate the references. You can save this anywhere on your computer. But depending on how you set the configuration file, [you may need to ensure that this file is located in the same folder as the Excel/Csv file that you want to generate references for](https://github.com/grahamjevon/ReG/wiki/Configuration-file-explained#importfilepath).
 
 ### 3. Download the .json file on this site
 
@@ -19,4 +19,4 @@ This is the configuration file. The program can run without this, but it allows 
 
 You can open and edit this file in any text editor (e.g. Notepad).
 
-You only need to open this file in order to configure your settings. Once this is complete, you can leave it untouched. You just need to ensure that this file is stored in the same location as the .py file.
+You only need to open this file in order to configure your settings. Once this is complete, you can leave it untouched. You just need to ensure that this file is stored in the same location as the .py file. [Click here for guidance on configuration](https://github.com/grahamjevon/ReG/wiki/Configuration-file-explained).
