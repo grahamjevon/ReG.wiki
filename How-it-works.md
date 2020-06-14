@@ -30,29 +30,28 @@ If the configured name of the column containing the hierarchy data is not presen
 
 If the "Reference" column already exists in the uploaded file AND it contains data, the program will display the contents of that column. It will ask you if you wish to continue. If you continue the data in that column will be overwritten.
 
-To continue, enter: Y
-To quit, enter: N
+* To continue, enter: Y
+* To quit, enter: N
 
 ## 6. Unexpected data in the hierarchy column [Conditional]
 
-If the hierarchy column, contains data not found in the configured hierarchy, the program will notify you. It will display a list of expected values and a separate list of unexpected values.
+If the hierarchy column contains data not found in the configured hierarchy, the program will notify you. It will display a list of expected values and a separate list of unexpected values.
 
 You have two options to resolve this:
 
-**A. Amend unexpected values**
+* Amend unexpected values
+* Build a bespoke hierarchy
 
-**B. Build a bespoke hierarchy**
-
-If you choose not to proceed with either option, the program will quit because it needs to recognise all of the data in the hierarchy column.
+If you choose not to proceed with either option, the program will quit because it needs to recognise all of the data in the hierarchy column in order to generate structured reference numbers.
 
 ## 7. Single child records [Conditional]
 
 If the hierarchy contains single child records (e.g. a Series that contains only one File), the program will inform you. It will:
 * Tell you the total number of single child records found
-* List every spreadsheet row number where these are found (these lists will be grouped by hierarchical level
+* List every spreadsheet row number where these are found (these lists will be grouped by hierarchical level)
 * Export a subset of the data that contains just the single child records and their parents.
 
-The lists and and exported subset will help the user investigate why these single child records are present, an whether or not they should remain.
+The lists and and exported subset will help the user investigate why these single child records are present, and whether or not they should remain.
 
 You then have five options:
 A. Delete children  - Delete all of the the single child records
