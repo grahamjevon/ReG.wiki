@@ -11,7 +11,7 @@ You can download and install this like any other application.
 
 ### 2. Download the .py file on this site
 
-This is the actual ReG program that you will run to generate the references. You can save this anywhere on your computer. In order to upload 
+This is the actual ReG program that you will run to generate the references. You can save this anywhere on your computer. For further guidance on where to store this file see here: https://github.com/grahamjevon/ReG/wiki/Configuration-file-explained#importfilepath
 
 ### 3. Download the .json file on this site
 
