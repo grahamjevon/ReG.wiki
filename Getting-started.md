@@ -1,0 +1,22 @@
+To run the program, you will need to:
+
+### 1. Have Python installed on your computer/laptop/Mac
+
+The program is written using the Python programming code. You therefore need a Python interpreter to run the program. There are many different Python packages available to download across the web. Here are two examples:
+
+* Python https://www.python.org/downloads/
+* Spyder (within the Anaconda package) https://www.anaconda.com/products/individual
+
+You can download and install this like any other application.
+
+### 2. Download the .py file on this site
+
+This is the actual ReG program that you will run to generate the references. You can save this anywhere on your computer. In order to upload 
+
+### 3. Download the .json file on this site
+
+This is the configuration file. The program can run without this, but it allows you to configure some settings to suit your bespoke requirements.
+
+You can open and edit this file in any text editor (e.g. Notepad).
+
+You only need to open this file in order to configure your settings. Once this is complete, you can leave it untouched. You just need to ensure that this file is stored in the same location as the .py file.
