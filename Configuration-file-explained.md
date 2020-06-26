@@ -1,16 +1,16 @@
-You can configure some values to make the program work for your particular needs. Here is a screenshot of the configuration file, open in Notepad++.
+You can configure some values to make the program work for your particular needs. Here is a screenshot of a configuration file example, open in Notepad++.
 
-![Screenshot of configuration file in Notepad++](https://github.com/grahamjevon/GJ_Images/blob/master/ConfigFileScreenshotNptepadPlusPlus.PNG)
+![Screenshot of configuration file in Notepad++](https://github.com/grahamjevon/GJ_Images/blob/master/ConfigFileScreenshot.PNG)
 
 The following ten settings can be changed:
 
 ## Hierarchy
 
-The hierarchy is configured in the top row. By default, the hierarchy contains 13 levels. It starts with "Fonds" and ends with "Sub-sub-sub-item".
+In the above example, the hierarchy contains 5 levels (starting with "Fonds" and ending with "Item". The hierarchy in the downloadable configuration file contains 13 levels. It starts with "Fonds" and ends with "Sub-sub-sub-item".
 
-You can change remove any of these terms and you can add as many new terms as you like. 
+You can remove any of these hierarchy terms and you can add as many new terms as you wish. 
 
-If you wish to alter the hierarchy, you just need to ensure the following:
+If you want to alter the hierarchy, you just need to ensure the following:
 
 * The hierarchy is contained within square brackets.
 * You hierarchy is ordered with the highest level first and the lowest level last.
@@ -33,9 +33,11 @@ The default encoding is utf-8-sig. In most instances, you should leave this unch
 
 ## ImportFilepath
 
-This will tell the program where to find the file you want to import. For example, if your file is located in the desktop, you should enter the following path: "C:/Desktop"
+This will tell the program where to find the file you want to import. For example, if your file is located on your desktop, you should enter something like: "C:/Users/gjevon/Desktop"
 
-If the configuration file is not present or the setting is blank, the program default to looking for the file in the same folder that the ReG software is located.
+Note: it is important to use forward slashed rather than back slashes.
+
+If the configuration file is not present or the setting is blank, the program will default to looking for the file in the same folder that the ReG program is saved.
 
 ## ImportPathUsePrefix
 
@@ -45,7 +47,7 @@ Selecting "Yes" will impact the import file path. It will use the prefix to find
 
 ![Windows folders](https://github.com/grahamjevon/GJ_Images/blob/master/ReG%20Desktop%20Folders.PNG)
 
-If the entered prefix is EAP0001, it will look inside the folder that begins EAP0001 for the file to upload.
+If the entered prefix is EAP0001, it will look inside the import file path for a folder that begins EAP0001. It will then look inside that folder for the folder to upload.
 
 ## ExcelWorksheet
 
@@ -53,9 +55,11 @@ If you import an Excel file that contains multiple worksheets, you must inform t
 
 ![Screenshot of Microsoft Excel worksheets](https://github.com/grahamjevon/GJ_Images/blob/master/ReG%20Worksheets.PNG)
 
-This configuration setting gives you the opportunity to specify the name of the particular worksheet you want to import. This is useful if you will regularly use the program on the same worksheet name. When you run the program it will automatically import the specified worksheet. If specified worksheet name is not present, you will be asked to select the name of the worksheet you wish to import.
+This configuration setting gives you the opportunity to specify the name of the particular worksheet you want to import. This is useful if you will regularly use the program on the same worksheet name. When you run the program it will automatically import the specified worksheet.
 
-If the worksheet name is likely to change, you can leave this setting blank. When you run the program on a spreadsheet with more than one worksheet, you will be asked which worksheet you want to import.
+If specified worksheet name is not present, you will be asked to specify the name of the worksheet you wish to import.
+
+If the worksheet name is likely to change, you can leave this setting blank. When you run the program on a spreadsheet with more than one worksheet, you will then be asked to specify the worksheet you want to import.
 
 ## HierarchyColumnName
 
