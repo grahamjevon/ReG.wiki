@@ -1,14 +1,31 @@
-You can configure some values to make the program work for your particular needs. The following settings can be changed
+You can configure some values to make the program work for your particular needs. Here is a screenshot of the configuration file, open in Notepad++.
+
+
+
+The following ten settings can be changed:
 
 ## Hierarchy
 
-You must list the levels within your institutions hierarchy inside square brackets. Each level should be entered inside inverted commas and each level should be separated by a comma. You should list the hierarchy levels in order. The highest level at the start and the lowest level at the end. For example:
+The hierarchy is configured in the top row. By default, the hierarchy contains 13 levels. It starts with "Fonds" and ends with "Sub-sub-sub-item".
 
-["Collection", "Series", "File", "Item"]
+You can change remove any of these terms and you can add as many new terms as you like. 
+
+If you wish to alter the hierarchy, you just need to ensure the following:
+
+* The hierarchy is contained within square brackets.
+* You hierarchy is ordered with the highest level first and the lowest level last.
+* Each term must be surrounded by "inverted commas".
+* Each term must be separated by a comma.
+
+_Example:_
+
+["Collection", "Section", "Series", "File", "Item"]
 
 When you run the program, if the hierarchy column contains any data not found in the configured hierarchy list, you will be warned and given three options to proceed.
 
-If the configuration file is not present or the setting is blank, the program will default to the following hierarchy: ["Fonds","Sub-fonds","Sub-sub-fonds","Sub-sub-sub-fonds","Series","Sub-series","Sub-sub-series","Sub-sub-sub-series","File","Item","Sub-item","Sub-sub-item","Sub-sub-sub-item"]
+If the configuration file is not present or the configured setting is blank, the program will default to the following hierarchy:
+
+["Fonds","Sub-fonds","Sub-sub-fonds","Sub-sub-sub-fonds","Series","Sub-series","Sub-sub-series","Sub-sub-sub-series","File","Item","Sub-item","Sub-sub-item","Sub-sub-sub-item"]
 
 ## Encoding
 
