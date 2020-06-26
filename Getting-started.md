@@ -15,7 +15,7 @@ This is the actual ReG program that you will run to generate the references. You
 
 ### 3. Download the .json file on this site
 
-This is the configuration file. The program can run without this, but it allows you to configure some settings to suit your bespoke requirements.
+This is the configuration file. The program can run without this, but it allows you to configure some settings to suit your particular requirements.
 
 You can open and edit this file in any text editor (e.g. Notepad).
 
