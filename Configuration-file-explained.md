@@ -1,6 +1,6 @@
 You can configure some values to make the program work for your particular needs. Here is a screenshot of the configuration file, open in Notepad++.
 
-
+![Screenshot of configuration file in Notepad++](https://github.com/grahamjevon/GJ_Images/blob/master/ConfigFileScreenshotNptepadPlusPlus.PNG)
 
 The following ten settings can be changed:
 
