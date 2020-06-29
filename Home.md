@@ -5,3 +5,7 @@ ReG is a python program that generates reference numbers for hierarchical data. 
 * [Configuration file explained](https://github.com/grahamjevon/ReG/wiki/Configuration-file-explained)
 * [Validating single child records](https://github.com/grahamjevon/ReG/wiki/Validating-Single-Child-Records)
 
+![Gif showing the ReG program running](https://github.com/grahamjevon/GJ_Images/blob/master/EAP1251PythonRun.gif)
+
+
+
