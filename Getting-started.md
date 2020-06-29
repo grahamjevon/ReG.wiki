@@ -12,7 +12,7 @@ Downloading Anaconda and using Spyder to run the program is similar to downloadi
 
 ### 2. Download ReG
 
-To download ReG, go to the Code page, select "Clone", and then select "Download Zip".
+To download ReG, [go to the "Code" page](https://github.com/grahamjevon/ReG), select "Clone", and then select "Download Zip".
 
 ![Screenshot showing how to download](https://github.com/grahamjevon/GJ_Images/blob/master/Screenshot%202020-06-29%20at%2014.40.47.png)
 
