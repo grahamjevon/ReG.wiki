@@ -54,11 +54,11 @@ If the hierarchy contains single child records (e.g. a Series that contains only
 The lists and and exported subset will help the user investigate why these single child records are present, and whether or not they should remain.
 
 You then have five options:
-A. Delete children  - Delete all of the the single child records
-B. Delete parents   - Delete all of the parents of single child records
-C. Keep             - Keep all the records (i.e. do not delete any records)
-D. Choose by level  - Make the above three decisions on a level-by-level basis (e.g. you might want to keep all of the single child records at "File" level, but delete single child records at the "Item" level.
-E. Cancel           - Quit the program
+1. Delete children  - Delete all of the the single child records
+1. Delete parents   - Delete all of the parents of single child records
+1.  Keep             - Keep all the records (i.e. do not delete any records)
+1.  Choose by level  - Make the above three decisions on a level-by-level basis (e.g. you might want to keep all of the single child records at "File" level, but delete single child records at the "Item" level.
+1.  Cancel           - Quit the program
 
 ## Exported files [Mandatory and Conditional]
 
