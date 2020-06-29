@@ -14,7 +14,7 @@ The prefix you enter will be applied to the beginning of every reference number 
 
 ## 2. Enter the name of the file you want to upload [Mandatory]
 
-You need to enter the full filename including the file extension
+You need to enter the full filename including the file extension.
 
 _Example:_ DatasetFilename.xlsx
 
