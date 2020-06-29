@@ -10,11 +10,11 @@ The program is written using the Python programming code. You therefore need a P
 
 Downloading Anaconda and using Spyder to run the program is similar to downloading Microsoft Office (Anaconda) and using Word (Spyder) to read and edit a document.
 
-### 2. Download the .py file on this site
+### 2. Download the ReG.py file on this site
 
 This is the actual ReG program that you will run to generate the references. You can save this anywhere on your computer. But depending on how you set the configuration file, [you may need to ensure that this file is located in the same folder as the Excel/Csv file that you want to generate references for](https://github.com/grahamjevon/ReG/wiki/Configuration-file-explained#importfilepath).
 
-### 3. Download the .json file on this site
+### 3. Download the ReG_Config.json file on this site
 
 This is the configuration file. The program can run without this, but it allows you to configure some settings to suit your particular requirements.
 
