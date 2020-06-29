@@ -2,12 +2,13 @@ To run the program, you will need to:
 
 ### 1. Have Python installed on your computer/laptop/Mac
 
-The program is written using the Python programming code. You therefore need a Python interpreter to run the program. There are many different Python packages available to download across the web. Here are two examples:
+The program is written using the Python programming code. You therefore need a Python interpreter to run the program. There are many different Python packages available to download across the web. Here are three examples:
 
 * Python https://www.python.org/downloads/
+* Microsoft Windows store: https://docs.microsoft.com/en-us/windows/python/beginners
 * Spyder (within the Anaconda package) https://www.anaconda.com/products/individual
 
-You can download and install this like any other application.
+Downloading Anaconda and using Spyder to run the program is similar to downloading Microsoft Office (Anaconda) and using Word (Spyder) to read and edit a document.
 
 ### 2. Download the .py file on this site
 
