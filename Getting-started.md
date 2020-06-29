@@ -10,14 +10,23 @@ The program is written using the Python programming code. You therefore need a P
 
 Downloading Anaconda and using Spyder to run the program is similar to downloading Microsoft Office (Anaconda) and using Word (Spyder) to read and edit a document.
 
-### 2. Download the ReG.py file on this site
+### 2. Download ReG
 
-This is the actual ReG program that you will run to generate the references. You can save this anywhere on your computer. But depending on how you set the configuration file, [you may need to ensure that this file is located in the same folder as the Excel/Csv file that you want to generate references for](https://github.com/grahamjevon/ReG/wiki/Configuration-file-explained#importfilepath).
+To download ReG, go to the Code page, select "Clone", and then select "Download Zip".
 
-### 3. Download the ReG_Config.json file on this site
+![Screenshot showing how to download](https://github.com/grahamjevon/GJ_Images/blob/master/Screenshot%202020-06-29%20at%2014.40.47.png)
+
+There are 2 main parts to this download:
+
+* The ReG program (ReG.py)
+* The configuration file (ReG_Config.json)
+
+You can save this anywhere on your computer. But depending on how you set the configuration file, you may need to ensure that these two files are located in the same folder as the Excel/Csv file that you want to generate references for.
+
+### 3. Configure the ReG_Config.json file
 
 This is the configuration file. The program can run without this, but it allows you to configure some settings to suit your particular requirements.
 
 You can open and edit this file in any text editor (e.g. Notepad).
 
-You only need to open this file in order to configure your settings. Once this is complete, you can leave it untouched. You just need to ensure that this file is stored in the same location as the .py file. [Click here for guidance on configuration](https://github.com/grahamjevon/ReG/wiki/Configuration-file-explained).
+You only need to open this file in order to configure your settings. Once this is complete, you can leave it untouched. You just need to ensure that this file is stored in the same location as the ReG.py file. [Click here for guidance on configuration](https://github.com/grahamjevon/ReG/wiki/Configuration-file-explained).
