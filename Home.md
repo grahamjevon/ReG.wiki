@@ -7,5 +7,7 @@ ReG is a python program that generates reference numbers for hierarchical data. 
 
 ![Gif showing the ReG program running](https://github.com/grahamjevon/GJ_Images/blob/master/EAP1251PythonRun.gif)
 
+![Two spreadsheets showing before and after](https://github.com/grahamjevon/GJ_Images/blob/master/BeforeAfterArrowExplanation.PNG)
+
 
 
