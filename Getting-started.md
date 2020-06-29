@@ -8,7 +8,7 @@ The program is written using the Python programming code. You therefore need a P
 * Microsoft Windows store: https://docs.microsoft.com/en-us/windows/python/beginners
 * Spyder (within the Anaconda package) https://www.anaconda.com/products/individual
 
-Downloading Anaconda and using Spyder to run the program is similar to downloading Microsoft Office (Anaconda) and using Word (Spyder) to read and edit a document.
+Downloading Anaconda and using Spyder to run the program is similar to downloading Microsoft Office (Anaconda) and using Excel (Spyder) to read and edit a spreadsheet.
 
 ### 2. Download ReG
 
