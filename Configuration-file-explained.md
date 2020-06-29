@@ -1,4 +1,10 @@
-You can configure some values to make the program work for your particular needs. Here is a screenshot of a configuration file example, open in Notepad++.
+# Download and save the configuration file
+
+The configuration file must be saved in the same location as the ReG.py file.
+
+# Editing the configuration file
+
+You can configure some values to make the program work for your particular needs. Here is a screenshot of a configuration file example (open in Notepad++).
 
 ![Screenshot of configuration file in Notepad++](https://github.com/grahamjevon/GJ_Images/blob/master/ConfigFileScreenshot.PNG)
 
@@ -6,7 +12,21 @@ The following ten settings can be changed:
 
 ## Hierarchy
 
-In the above example, the hierarchy contains 5 levels (starting with "Fonds" and ending with "Item". The hierarchy in the downloadable configuration file contains 13 levels. It starts with "Fonds" and ends with "Sub-sub-sub-item".
+In the above example, the hierarchy contains 5 levels (starting with "Fonds" and ending with "Item". The hierarchy in the downloadable configuration file contains 13 levels:
+
+* Fonds
+* Sub-fonds
+* Sub-sub-fonds
+* Sub-sub-sub-fonds
+* Series
+* Sub-series
+* Sub-sub-series
+* Sub-sub-sub-series
+* File
+* Item
+* Sub-item
+* Sub-sub-item
+* Sub-sub-sub-item
 
 You can remove any of these hierarchy terms and you can add as many new terms as you wish. 
 
@@ -17,15 +37,13 @@ If you want to alter the hierarchy, you just need to ensure the following:
 * Each term must be surrounded by "inverted commas".
 * Each term must be separated by a comma.
 
-_Example:_
+### Example:
 
 ["Collection", "Section", "Series", "File", "Item"]
 
-When you run the program, if the hierarchy column contains any data not found in the configured hierarchy list, you will be warned and given three options to proceed.
+If the configuration file is not present or the configured setting is blank, the hierarchy will default to the 13 levels listed above:
 
-If the configuration file is not present or the configured setting is blank, the program will default to the following hierarchy:
-
-["Fonds","Sub-fonds","Sub-sub-fonds","Sub-sub-sub-fonds","Series","Sub-series","Sub-sub-series","Sub-sub-sub-series","File","Item","Sub-item","Sub-sub-item","Sub-sub-sub-item"]
+_When you run the program, if the hierarchy column contains any data not found in the configured hierarchy list, you will be warned and given two options to proceed._
 
 ## Encoding
 
@@ -55,11 +73,9 @@ If you import an Excel file that contains multiple worksheets, you must inform t
 
 ![Screenshot of Microsoft Excel worksheets](https://github.com/grahamjevon/GJ_Images/blob/master/ReG%20Worksheets.PNG)
 
-This configuration setting gives you the opportunity to specify the name of the particular worksheet you want to import. This is useful if you will regularly use the program on the same worksheet name. When you run the program it will automatically import the specified worksheet.
+This configuration setting gives you the opportunity to specify the name of worksheet you want to import. This is useful if you will regularly use the program on the same worksheet name. When you run the program it will automatically import the specified worksheet.
 
-If specified worksheet name is not present, you will be asked to specify the name of the worksheet you wish to import.
-
-If the worksheet name is likely to change, you can leave this setting blank. When you run the program on a spreadsheet with more than one worksheet, you will then be asked to specify the worksheet you want to import.
+If the worksheet name is likely to change, you can leave this setting blank. When you run the program on a spreadsheet with more than one worksheet, you will then be asked to specify the worksheet you want to import. You will also be asked to specify the name of the worksheet if the configured worksheet name is not present in the imported spreadsheet.
 
 ## HierarchyColumnName
 
@@ -75,13 +91,13 @@ You should enter the name of the column where you want the reference numbers to 
 
 When you run the program:
 
-If this column name is not present in the imported dataset, this column will be added to the dataset.
-If this column is present, the data in this column will be overwritten. If this column contains any data, you will be warned before it overwrites any data.
-If the configuration file is not present or the setting is blank, the program use the default column name "Reference".
+* If this column name is not present in the imported dataset, this column will be added to the dataset.
+* If this column is present, the data in this column will be overwritten. If this column contains any data, you will be warned before it overwrites any data.
+* If the configuration file is not present or the setting is blank, the program use the default column name "Reference".
 
 ## OutputFormat
 
-You can choose to export the tranformed data set in one of three formats:
+You can choose to export the transformed data set in one of three formats:
 
 "csv"
 "xls"
@@ -90,7 +106,9 @@ If the configuration file is not present or the setting is blank, the program wi
 
 ## ExportFilepath
 
-This will tell the program where to export the file(s) it generates. For example, if you want to export the file to your desktop, you should enter the following path: "C:/Desktop"
+This will tell the program where to export the file(s) it generates. For example, if you want the new file to be saved on your desktop, you should enter something like: "C:/Users/gjevon/Desktop"
+
+Note: it is important to use forward slashed rather than back slashes.
 
 If the configuration file is not present or the setting is blank, the program default to exporting the file to the same folder that the ReG software is located.
 
