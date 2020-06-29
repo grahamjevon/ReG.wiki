@@ -3,7 +3,7 @@ ReG is a python program that generates reference numbers for hierarchical data. 
 * [Getting started](https://github.com/grahamjevon/ReG/wiki/Getting-started)
 * [How it works](https://github.com/grahamjevon/ReG/wiki/How-it-works)
 * [Configuration file explained](https://github.com/grahamjevon/ReG/wiki/2.-Configuration-file-explained)
-* [Additional data validation features](https://github.com/grahamjevon/ReG/wiki/Validating-Single-Child-Records)
+* [Additional data validation features](https://github.com/grahamjevon/ReG/wiki/4.-Additional-data-validation-features)
 
 You can find out more about the program by reading this blog post.
 
