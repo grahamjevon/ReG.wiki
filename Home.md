@@ -1,4 +1,4 @@
-ReG is a python program that generates reference numbers for hierarchical data. It is specifically designed for structured archival metadata, but could be used to generate references for other purposes. You can find out more about its origins via this blog post.
+ReG is a python program that generates reference numbers for hierarchical data. It is specifically designed for structured archival metadata, but could be used to generate references for other purposes.
 
 * [Getting started](https://github.com/grahamjevon/ReG/wiki/1.-Getting-started)
 * [Configuration file explained](https://github.com/grahamjevon/ReG/wiki/2.-Configuration-file-explained)
